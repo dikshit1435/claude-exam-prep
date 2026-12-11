@@ -1,0 +1,6 @@
+[
+ {"code":"CCAO-F","short":"Associate","name":"Associate – Foundations","date":"2026-12-18","time":"Fri 18 Dec, 3:15 PM IST.","note":"Check in from 2:45 PM.","pass":720,"file":"data/ccao-f.json"},
+ {"code":"CCAR-F","short":"Architect F","name":"Architect – Foundations","date":"2027-01-01","time":"Fri 1 Jan, 3:15 PM IST.","note":"Check in from 2:45 PM.","pass":720,"file":"data/ccar-f.json"},
+ {"code":"CCDV-P","short":"Developer P","name":"Developer – Professional","date":"2027-02-12","time":"Fri 12 Feb, 3:15 PM IST.","note":"Check in from 2:45 PM.","pass":720,"file":"data/ccdv-p.json"},
+ {"code":"CCAR-P","short":"Architect P","name":"Architect – Professional","date":"2027-03-12","time":"Fri 12 Mar, 3:15 PM IST.","note":"Check in from 2:45 PM.","pass":720,"file":"data/ccar-p.json"}
+]
